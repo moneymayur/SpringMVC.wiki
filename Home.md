@@ -28,3 +28,8 @@ public int[] sort(int[] numbers);
 public BubbleSort implements SortAlgo{}
 
 public QuickSort implements SortAlgo{}
+
+
+Inversion of Control
+
+Control is in the hands of dependency injection or in the hands of the user who will create the bean.
