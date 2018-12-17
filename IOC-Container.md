@@ -1,0 +1,1 @@
+@Component  -> Create beans of it.
